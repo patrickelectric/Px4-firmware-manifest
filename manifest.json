@@ -182,6 +182,22 @@
     ]
   },
   {
+    "board_id": 110,
+    "platform": "syro_fmu-v6x_default",
+    "USBID": [
+      "0x3643/0x0001",
+      "0x3643/0x0001"
+    ],
+    "brand_name": "Syro",
+    "manufacturer": "Syro",
+    "description": "Firmware for the SYROFMUv6X board",
+    "summary": "SYROFMUv6X",
+    "bootloader_str": [
+      "syro_fmu-v6x",
+      "Syro"
+    ]
+  },
+  {
     "board_id": 1189,
     "platform": "corvon_743v1_default",
     "USBID": [
